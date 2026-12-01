@@ -1,0 +1,33 @@
+import { Router } from 'express';
+import authRoutes from './authRoutes.js';
+import customerRoutes from './customerRoutes.js';
+import transactionRoutes from './transactionRoutes.js';
+import paymentRoutes from './paymentRoutes.js';
+import dashboardRoutes from './dashboardRoutes.js';
+import reminderRoutes from './reminderRoutes.js';
+import notificationRoutes from './notificationRoutes.js';
+import reportRoutes from './reportRoutes.js';
+import aiRoutes from './aiRoutes.js';
+import statementRoutes from './statementRoutes.js';
+import searchRoutes from './searchRoutes.js';
+import shopRoutes from './shopRoutes.js';
+import userRoutes from './userRoutes.js';
+import auditRoutes from './auditRoutes.js';
+
+const router = Router();
+router.use('/auth', authRoutes);
+router.use('/customers', customerRoutes);
+router.use('/transactions', transactionRoutes);
+router.use('/payments', paymentRoutes);
+router.use('/dashboard', dashboardRoutes);
+router.use('/reminders', reminderRoutes);
+router.use('/notifications', notificationRoutes);
+router.use('/reports', reportRoutes);
+router.use('/ai', aiRoutes);
+router.use('/statements', statementRoutes);
+router.use('/search', searchRoutes);
+router.use('/shop', shopRoutes);
+router.use('/users', userRoutes);
+router.use('/audit-logs', auditRoutes);
+
+export default router;

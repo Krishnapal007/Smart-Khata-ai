@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { font-feature-settings: 'tnum' 1; background:#F8F5EE; color:#17324D; }
+  ::selection { background:#FFC09E; color:#17324D; }
+  *:focus-visible { outline:2px solid #ED6A25; outline-offset:2px; }
+}
+
+@layer components {
+  .app-surface { background:#F8F5EE; }
+  .app-card { border-color:#E8E0D2 !important; box-shadow:0 2px 12px rgba(23,50,77,.055) !important; }
+  .page-title { font-family:"Lora", Georgia, serif; font-size:1.35rem; line-height:1.25; font-weight:600; color:#17324D; letter-spacing:-.01em; }
+  .page-subtitle { margin-top:.35rem; font-size:.8rem; line-height:1.45; color:#6A6F93; }
+  .section-kicker { font-size:.68rem; font-weight:800; text-transform:uppercase; letter-spacing:.12em; color:#ED6A25; }
+  .app-link { color:#17324D; font-weight:700; }
+  .app-link:hover { color:#ED6A25; }
+  .mobile-bottom-nav { padding-bottom:env(safe-area-inset-bottom); }
+}
+
+@layer utilities {
+  .num { font-variant-numeric:tabular-nums; }
+  .ledger-rule { background-image:repeating-linear-gradient(to bottom, transparent, transparent 27px, #ECEDF3 28px); }
+  .scrollbar-thin::-webkit-scrollbar { width:6px; height:6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background:#B9B7AE; border-radius:999px; }
+}
+
+
+/* Reference-matched visual polish: compact business dashboard, navy/orange, warm paper */
+@layer components {
+  .app-shell { background: #F6F2E9; }
+  .dashboard-grid { gap: 14px; }
+  .app-card { border-radius: 10px !important; box-shadow: 0 1px 3px rgba(15,42,66,.06), 0 6px 18px rgba(15,42,66,.04) !important; }
+  .page-title { letter-spacing: -.025em; }
+}
+
+/* Keep the product looking like a real small-business application rather than a generic AI template. */
+@media (min-width: 1024px) {
+  .app-main-content { max-width: 1480px; margin: 0 auto; width: 100%; min-width: 0; }
+}

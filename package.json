@@ -1,0 +1,20 @@
+{
+  "name": "smart-khata-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Smart Khata AI — AI-powered udhaar & customer credit management system",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:seed": "npm --prefix backend run seed",
+    "backend:test": "npm --prefix backend test",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "server:dev": "npm --prefix backend run dev",
+    "server:seed": "npm --prefix backend run seed",
+    "server:test": "npm --prefix backend test",
+    "client:dev": "npm --prefix frontend run dev",
+    "client:build": "npm --prefix frontend run build",
+    "dev": "npm --prefix backend run dev"
+  }
+}
